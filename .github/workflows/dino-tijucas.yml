@@ -1,0 +1,42 @@
+name: Montar O Dino de Tijucas
+on:
+  workflow_dispatch:
+  push:
+    branches: ['producao/dino-tijucas-3d']
+    paths:
+      - '.github/workflows/dino-tijucas.yml'
+      - 'episodios/dino-tijucas/filme3d/**'
+      - '!episodios/dino-tijucas/filme3d/*.md'
+      - 'episodios/dino-tijucas/fontes/nilton-dino.webp'
+      - 'package*.json'
+permissions:
+  contents: read
+jobs:
+  montar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar FFmpeg e dependências da montagem
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          npm ci --no-audit --no-fund
+      - name: Conferir os 28 planos e montar a versão legendada
+        run: npm run dino
+      - name: Decodificar e conferir o filme inteiro
+        working-directory: episodios/dino-tijucas/filme3d/out
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,nb_frames,width,height,duration,r_frame_rate Dino_de_Tijucas_3D.mp4
+          ffmpeg -nostdin -v error -xerror -i Dino_de_Tijucas_3D.mp4 -f null -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dino-de-Tijucas-V3
+          path: episodios/dino-tijucas/filme3d/out/Dino_de_Tijucas_3D.mp4
+          if-no-files-found: error
+          compression-level: 0
