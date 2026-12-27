@@ -1,0 +1,66 @@
+# Histórias de Tijucas • SC
+
+Transforme entrevistas e textos em Reels verticais que contam uma história de cada vez. O agente faz a pesquisa e escreve o roteiro. A ferramenta local organiza a direção, desenha a prévia, encaixa clipes, aplica títulos e legendas, mistura áudio e verifica o MP4.
+
+**Comece pelo [exemplo fictício](exemplo/historia.json).** Uma oficina recebe um pedido de uma avó para consertar um carro parado há 20 anos. A escala do carro muda tudo. O exemplo não contém dados de clientes.
+
+[Diretrizes do agente](AGENTS.md) · [Pauta](docs/briefing.md) · [Comparação de ferramentas e fontes](docs/ferramentas.md)
+
+## Rodar no Windows, macOS ou Linux
+
+Abra a raiz da pasta no Codex ou Antigravity. Use Node.js 22 ou mais recente e FFmpeg com `ffprobe`, `libx264` e AAC no PATH. Para textos e transcrição, use também Python 3.10+ (no Windows pode ser `py`). A aparência tipográfica da demonstração usa Barlow Condensed Bold e DM Sans Bold, com alternativas do sistema. Se instalar fontes, reinicie o processo de renderização.
+
+```powershell
+git clone https://github.com/evydenciaa/videos.git
+cd videos
+npm install
+npm run check
+npm run demo
+```
+
+Abra **build/exemplo/previa.mp4**. A demonstração é local, silenciosa e dispensa chaves. O primeiro `npm install` requer internet. Se o PowerShell bloquear o atalho de npm, use `npm.cmd`.
+
+## Pedido para colar no agente
+
+> Leia AGENTS.md. Crie um episódio para a empresa que vou apresentar, em Tijucas/SC. Use os links e textos abaixo como fontes. Encontre um detalhe surpreendente, confira as versões e proponha três aberturas. Escolha uma, escreva uma história original de 20 a 35 segundos e prepare uma prévia vertical com uma pergunta final. Entregue também as fontes com minutos, a direção de cada cena e a legenda do post. Avance sem serviços pagos e sem publicar. Aqui estão os materiais…
+
+O Codex e o Antigravity podem ler as mesmas três skills de projeto em [`.agents/skills`](.agents/skills). Se o cliente não as listar, peça que leia os arquivos indicados em `AGENTS.md`. A instalação global de skills de terceiros é opcional.
+
+## Fluxo por empresa
+
+1. `node reel.js new oficina` cria `projetos/oficina/`. Escolha um nome em minúsculas sem espaços. Preencha o briefing ou entregue os materiais ao agente.
+2. Coloque textos, SRT, VTT, áudio e vídeo em `fontes/`. Para vídeos públicos, use `fontes/links.txt` com uma URL por linha. Rode `python fontes.py oficina` para arquivos de texto e legendas locais. O índice em `evidencias.json` registra os trechos e avisos. Cada execução substitui o índice, por isso combine as opções ao usar fontes mistas.
+3. Para buscar legendas do YouTube, instale `python -m pip install "youtube-transcript-api>=1.2,<2"` e use `python fontes.py oficina --youtube`. Para transcrever mídia local, instale `python -m pip install "faster-whisper>=1.1,<2"` e use `python fontes.py oficina --transcrever`. Pode combinar `--youtube --transcrever`. O Whisper baixa o modelo no primeiro uso. O leitor de legendas pode falhar por idioma, bloqueio ou falta de transcrição. Nesse caso, importe uma cópia autorizada ou consulte a transcrição visível no YouTube.
+4. O agente lê os trechos, verifica fatos e escreve `projetos/oficina/historia.json` conforme [o modelo](exemplo/historia.json). O comando `plan` compila o roteiro que o agente escreveu. Sozinho, não interpreta a entrevista.
+5. Rode `node reel.js plan oficina` e `node reel.js preview oficina`. A opção `--hd` exporta a prévia a 1080 × 1920. A prévia normal é 540 × 960 e ambas usam 30 fps. Confira texto, recortes e áudio no celular.
+6. Se quiser animação generativa, use os prompts em `build/oficina/direcao.md`. Importe clipes verticais em `projetos/oficina/media/<id>.mp4` com pelo menos a duração da cena. O render usa o início do arquivo, corta o excesso, ignora o som do clipe e sobrepõe títulos e legendas. Onde não houver MP4, usa a ilustração local escolhida. Para uma cena própria, adicione o desenho em `lib/art.js` e registre o nome em `lib/story.js`.
+7. Refaça a prévia quando trocar mídia ou texto. Resolva as pendências com as fontes. Após aprovação, edite `build/oficina/revisao.json` mantendo a versão. Marque `aprovado` como `true` e indique explicitamente `aceitarVetor` se restarem cenas desenhadas e `semVoz` se não houver locução. Rode `node reel.js final oficina`. A versão cobre o roteiro e os arquivos de áudio e vídeo usados. Alterações no programa ou em fontes tipográficas exigem nova conferência visual.
+8. Confira `build/oficina/final.mp4`, `final-capa.png`, `final-qa.json`, `legendas.srt`, `narracao.txt` e `post.txt`. O JSON de controle informa quadros, formatos, duração, arquivos de som e cenas vetoriais. O SRT contém uma entrada por plano. Não há envio automático a redes.
+
+## Geração opcional
+
+| Objetivo | Comando de simulação ou operação local |
+|---|---|
+| Ver o texto de uma locução em português | `node reel.js voz oficina` |
+| Propor tempos com dados da ElevenLabs | `node reel.js sync oficina` |
+| Conferir o prompt de um plano com ID pedido | `node reel.js omni oficina pedido` |
+| Usar uma referência visual autorizada, comum aos planos | `node reel.js omni oficina pedido --referencia` |
+
+Somente os comandos `omni` e `voz` aceitam envio pago com **`--enviar`**. Cada execução solicita uma única geração. Verifique preço e autorização antes de usar. Defina as variáveis no ambiente do processo. O programa não lê arquivos .env automaticamente.
+
+- **Voz** — use `ELEVENLABS_API_KEY` e `ELEVENLABS_VOICE_ID` de voz licenciada. Depois da geração real, `sync` lê `media/voz-tempos.json` e oferece `build/oficina/sincronizada.json`. Confira e aplique a proposta em `historia.json` antes dos clipes. Alterou o texto? Refaça os tempos. Sem marcações, o destaque é estimado por palavra dentro da cena. Também pode usar uma gravação completa em `media/voz.wav` ou `voz.mp3`, alinhada ao roteiro.
+- **Clipes** — use `GEMINI_API_KEY` para Gemini Omni 1.2 Flash. A opção de referência inclui `media/referencia.png`. O pedido é 9:16, 720p, duração arredondada para cima com mínimo de 3 s. O master amplia os clipes de 720p e desenha a tipografia na resolução de saída. Um clipe de 2,5 s usa 3 s de geração. Para usar Flow manualmente, cole cada prompt e salve os arquivos com os IDs correspondentes.
+- **Som** — guarde a trilha original ou autorizada como `media/trilha.wav` ou `trilha.mp3`, cobrindo o episódio. A mistura reduz a trilha quando há voz e aplica um limitador. Faça a escuta final. Um áudio curto não é repetido automaticamente.
+- **Falha ou custo incerto** — o recibo `*.pedido.json` fica ao lado da mídia. Se houver timeout, examine o histórico do provedor e o arquivo `*.recebido` antes de arquivar o pedido. Evite disparo duplicado. O programa não reenvia sozinho.
+
+## Verificar a instalação
+
+```powershell
+npm test
+python -m unittest discover -s tests
+npm run smoke
+```
+
+O teste integrado usa um clipe sintético a 24 fps, ilustrações e duas faixas de áudio de teste. Ele valida renderização, restrições de revisão e decodificação do master. Os testes de provedores são simulações locais.
+
+**Privacidade** — este repositório é público. Não compartilhe `projetos/`, `build/`, chaves, gravações ou recibos no Git. Mantenha cópia privada desses diretórios. A prévia é recriável com os arquivos do projeto, os modelos visuais e as fontes usadas na produção.

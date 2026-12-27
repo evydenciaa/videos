@@ -1,0 +1,89 @@
+{
+  "empresa": "Oficina Vira-Volta (exemplo fictício)",
+  "ficticia": true,
+  "estilo": "Animação de recortes em papel com textura artesanal, paleta coral, azul petróleo e mostarda. Mesmo carro compacto caramelo, mesma oficina. Luz de fim de tarde. Nenhuma pessoa visível.",
+  "fatos": [
+    {
+      "id": "f1",
+      "estado": "ficcao",
+      "texto": "Uma oficina recuperou um carrinho de brinquedo guardado por duas décadas.",
+      "fonte": "Ficção criada para demonstração",
+      "trecho": "Premissa"
+    },
+    {
+      "id": "f2",
+      "estado": "ficcao",
+      "texto": "O pedido era de uma avó. Ela queria presentear o neto com o carrinho que tinha sido do pai dele.",
+      "fonte": "Ficção criada para demonstração",
+      "trecho": "Desfecho"
+    }
+  ],
+  "pendencias": [],
+  "cenas": [
+    {
+      "id": "pedido",
+      "seg": 3,
+      "arte": "telefone",
+      "titulo": "O pedido\nmais estranho",
+      "fala": "Uma avó ligou pra oficina Vira-Volta.",
+      "acao": "Telefone de disco vermelho balança sobre uma bancada. Travelling curto.",
+      "fatos": [
+        "f2"
+      ]
+    },
+    {
+      "id": "garagem",
+      "seg": 3,
+      "arte": "estrada",
+      "titulo": "Vinte anos\nparado",
+      "fala": "Ela queria pôr um carro pra rodar de novo.",
+      "acao": "Close lateral de um carro antigo caramelo, sem revelar escala. Poeira flutua.",
+      "fatos": [
+        "f1"
+      ]
+    },
+    {
+      "id": "prazo",
+      "seg": 3,
+      "arte": "tempo",
+      "titulo": "Mas tinha\num detalhe",
+      "fala": "O carro cabia na palma da mão.",
+      "acao": "A câmera recua. O carro é uma miniatura ao lado de um relógio grande.",
+      "fatos": [
+        "f1"
+      ]
+    },
+    {
+      "id": "conserto",
+      "seg": 3,
+      "arte": "loja",
+      "titulo": "Rodas\nnovinhas",
+      "fala": "A oficina recuperou o carrinho de brinquedo.",
+      "acao": "Porta da oficina sobe e revela a miniatura andando na bancada.",
+      "fatos": [
+        "f1"
+      ]
+    },
+    {
+      "id": "presente",
+      "seg": 3.5,
+      "arte": "estrada",
+      "titulo": "De pai\npra filho",
+      "fala": "Era do pai. Agora ia ser o presente do neto.",
+      "acao": "O carrinho cruza uma mesa com uma fita de presente esvoaçando na traseira.",
+      "fatos": [
+        "f2"
+      ]
+    },
+    {
+      "id": "pergunta",
+      "seg": 3.5,
+      "arte": "placa",
+      "titulo": "Sua vez",
+      "fala": "Que brinquedo você guardaria por vinte anos?",
+      "acao": "O carro estaciona diante de uma cidade em miniatura, plano geral.",
+      "fatos": []
+    }
+  ],
+  "post": "Qual brinquedo da sua infância você passaria adiante? História fictícia da série de demonstração."
+}
