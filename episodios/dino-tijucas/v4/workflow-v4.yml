@@ -1,0 +1,41 @@
+name: Montar O Dino de Tijucas V4
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  montar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Instalar dependências de montagem
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg unzip
+          npm ci --no-audit --no-fund
+      - name: Conferir o pacote público e extrair apenas os planos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download dino-tijucas-3d-v4 --pattern Dino_de_Tijucas_V4_Projeto.zip --pattern SHA256SUMS.txt
+          grep -E '^[0-9a-f]{64}  Dino_de_Tijucas_V4_Projeto\.zip$' SHA256SUMS.txt | sha256sum --check -
+          unzip -q Dino_de_Tijucas_V4_Projeto.zip 'episodios/dino-tijucas/v4/out/planos/p??.mp4'
+      - name: Validar o corte, montar as três versões e decodificar
+        working-directory: episodios/dino-tijucas/v4
+        run: |
+          node -e "require('../../../lib/cinema').checkPlan(require('./cinema.json'))"
+          python3 montar.py --camadas
+          python3 validar.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dino-de-Tijucas-V4
+          path: episodios/dino-tijucas/v4/entrega/*.mp4
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2

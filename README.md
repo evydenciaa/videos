@@ -2,7 +2,13 @@
 
 Transforme entrevistas e textos em Reels verticais que contam uma história de cada vez. O agente faz a pesquisa e escreve o roteiro. A ferramenta local organiza a direção, desenha a prévia, encaixa clipes, aplica títulos e legendas, mistura áudio e verifica o MP4.
 
-## O Dino de Tijucas
+## O Dino de Tijucas • V4
+
+[Filme em 1080 × 1920](https://github.com/evydenciaa/videos/releases/download/dino-tijucas-3d-v4/Dino_de_Tijucas_V4.mp4) · [Projeto com 49 planos e Blender](https://github.com/evydenciaa/videos/releases/download/dino-tijucas-3d-v4/Dino_de_Tijucas_V4_Projeto.zip) · [Todos os downloads](https://github.com/evydenciaa/videos/releases/tag/dino-tijucas-3d-v4) · [Guia de montagem](episodios/dino-tijucas/v4/README.md)
+
+O Dino conta sua história em 1min43s e lembra as viagens de quem passava pela Avenida Beira-Rio rumo à BR-101. O episódio tem roteiro, narração, áudio separado, capas e comparativo com a V3. Criação do vídeo por Anderson Marques Vieira.
+
+## O Dino de Tijucas • V3
 
 [Assistir e baixar o filme](https://github.com/evydenciaa/videos/releases/tag/dino-tijucas-3d-v3) · [Baixar o projeto V3 em ZIP](https://github.com/evydenciaa/videos/archive/refs/tags/dino-tijucas-3d-v3.zip) · [Guia de edição e montagem na nuvem](episodios/dino-tijucas/README.md)
 
