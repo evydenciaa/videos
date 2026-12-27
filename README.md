@@ -2,6 +2,12 @@
 
 Transforme entrevistas e textos em Reels verticais que contam uma história de cada vez. O agente faz a pesquisa e escreve o roteiro. A ferramenta local organiza a direção, desenha a prévia, encaixa clipes, aplica títulos e legendas, mistura áudio e verifica o MP4.
 
+## O Dino de Tijucas
+
+[Assistir e baixar o filme](https://github.com/evydenciaa/videos/releases/tag/dino-tijucas-3d-v3) · [Baixar o projeto V3 em ZIP](https://github.com/evydenciaa/videos/archive/refs/tags/dino-tijucas-3d-v3.zip) · [Guia de edição e montagem na nuvem](episodios/dino-tijucas/README.md)
+
+O episódio de 59,8 segundos reúne 28 planos, voz em português, legendas e o reencontro de duas gerações na Beira-Rio. O código usa o mesmo formato vertical da série e mantém a demonstração original independente.
+
 ## Série em 3D com voz
 
 **Comece pelo [guia de cinema 3D](docs/cinema-3d.md)** e pela [pesquisa de ferramentas no GitHub](docs/pesquisa-cinema-3d.md). O padrão editorial é um personagem autoral em ação no primeiro segundo, locução sintética em português, cortes dirigidos pela voz, efeitos sonoros, legendas em movimento e uma pergunta que convide a comentar.
