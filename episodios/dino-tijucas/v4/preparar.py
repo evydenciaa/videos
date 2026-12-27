@@ -63,13 +63,50 @@ def mapa(txt):
  for word in re.findall(r'[a-zà-ú]+',txt.lower()):
   for s in sil.inserted(word).split('-'):
    s=''.join(c for c in unicodedata.normalize('NFD',s) if c.isascii())
-   if s.startswith(('ch','x','j')):s='j'+s[1:]
-   if s.startswith(('c','z','s')):s='s'+s[1:]
+   if s.startswith(('ch','x','j','ge','gi')):s='j'+s[1:]
+   elif s.startswith(('ce','ci','z','s','ç')):s='s'+s[1:]
    if any(c in 'aeiou' for c in s):v.append(s)
  return ' '.join(v)
 v3.MAPA=[mapa(t) for a,b,t in cues];v3.FRAMES=N
 v3.SAMPLES=N*1600
 r=v3.curvas(v,[(a/30,b/30) for a,b,_ in cues])
+# Ajuste no ataque da sílaba. A janela segue o núcleo de energia calculado
+# pelo mesmo estimador das vogais. Os fechamentos de P/B/M têm prioridade.
+def ataque(dados):
+ grave,agudo=v3.energia(v)
+ segundos=(np.arange(len(grave))+.5)/100
+ quadro=(np.arange(N)+.5)/FPS
+ for indice,(a,b,_) in enumerate(cues):
+  mask=(segundos>=a/FPS)&(segundos<b/FPS)
+  t=segundos[mask];base=grave[mask];high=agudo[mask]
+  nivel=max(.15,np.percentile(base,93))
+  env=np.minimum(1,(base/nivel)**.70)
+  if env.max()<.085:continue
+  silabas=v3.MAPA[indice].split()
+  pos=v3.centros(silabas,env,t,indice+1)
+  for j,(s,k) in enumerate(zip(silabas,pos)):
+   con=s[0]
+   if con not in 'sjrl':continue
+   ini=max(0,k-11,pos[j-1]+1 if j else 0)
+   if k<=ini:continue
+   idx=np.arange(ini,k)
+   if con in 'sj':
+    score=high[idx]/nivel-.015*abs(k-6-idx)
+    centro=idx[np.argmax(score)]
+   else:centro=idx[np.argmin(env[idx]+.032*abs(k-5-idx))]
+   d=quadro[a:b]-t[centro]
+   curva=np.maximum(0.,1-(d/(.064 if con=='r' else .077))**2)**2
+   f=dados[a:b]; w=curva*(1-f[:,3])
+   # abertura, projeção, largura, ponta. R breve, L sustentado, CH arredondado.
+   alvo={'s':(.132,.045,.82,.24),'j':(.18,.78,.12,.31),
+         'r':(.295,.23,.25,.83),'l':(.266,.09,.48,.97)}[con]
+   for col,val in zip([0,1,2,4],alvo):f[:,col]+=(val-f[:,col])*w*.86
+ return dados
+# O arquivo e o reencontro Cycles usam a animação já consolidada.
+alterado=ataque(r.copy())
+for s in shots:
+ if s['i'] in {0,1,2,3,4,5,14,20,22,23,24,25,26,27,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,46,47,48}:
+  r[s['a']:s['b']]=alterado[s['a']:s['b']]
 np.savetxt('som/boca.txt',r[:,0],fmt='%.5f')
 np.savetxt('som/visemas.txt',r[:,1:],fmt='%.5f')
 print(len(rows),'planos,',N,'quadros,',len(cues),'legendas')

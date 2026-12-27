@@ -86,7 +86,17 @@ def montar(origem):
   signal=(np.sin(2*np.pi*hz*t)+.18*np.sin(2*np.pi*(2.011*hz)*t))*(1-np.exp(-t*900))*np.exp(-t*18)
   s[k:k+len(t)]+=signal[:,None]*.056
  gravar('efeitos',s);gravar('trilha',m)
-if '--estudio' in sys.argv:montar(Path(sys.argv[sys.argv.index('--estudio')+1]))
+# Uma única passada sobre o stem recém-criado. O WAV público já inclui as curvas.
+if '--estudio' in sys.argv or '--aplicar-automacao' in sys.argv:
+ if '--estudio' in sys.argv: montar(Path(sys.argv[sys.argv.index('--estudio')+1]))
+ fx=ler(S/'efeitos.wav')
+ t=np.arange(n)/sr
+ for l,r,db in [(9.68,12.52,-3),(12.53,17.22,-6),(17.25,19.95,-4),(20.15,21.03,-4),
+               (29.83,32.35,-2.8),(33.59,35.97,-2.3),(41.97,43.98,-4.1),
+               (49.03,52.86,-6.5),(55.71,57.35,-3.1),(72.78,77.13,-3.8),(80.97,86.67,-2.1)]:
+  w=np.interp(t,[l-.105,l+.035,r-.05,r+.18],[0,1,1,0])
+  fx*=np.power(10.,w[:,None]*(db/20))
+ gravar('efeitos',fx)
 mix=voz+ler(S/'trilha.wav')+ler(S/'efeitos.wav')
 gravar('mix',.911*np.tanh(mix*1.14))
 cmd=['ffmpeg','-v','info','-i','som/mix.wav','-af','loudnorm=I=-14:TP=-1.25:LRA=9:print_format=json','-f','null','-']
