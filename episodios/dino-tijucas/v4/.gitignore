@@ -1,0 +1,13 @@
+out/
+entrega/
+*.exe
+*.lib
+*.pdb
+som/*.rgba
+*.blend
+*.part
+!Dino_de_Tijucas_V4.srt
+!som/mix.wav
+!som/voz.wav
+!som/trilha.wav
+!som/efeitos.wav

@@ -1,0 +1,622 @@
+{
+ "fps": 30,
+ "N": 3096,
+ "shots": [
+  {
+   "i": 0,
+   "a": 0,
+   "b": 39,
+   "name": "encontro"
+  },
+  {
+   "i": 1,
+   "a": 39,
+   "b": 72,
+   "name": "cauda"
+  },
+  {
+   "i": 2,
+   "a": 72,
+   "b": 124,
+   "name": "sorriso"
+  },
+  {
+   "i": 3,
+   "a": 124,
+   "b": 157,
+   "name": "camera"
+  },
+  {
+   "i": 4,
+   "a": 157,
+   "b": 194,
+   "name": "recorte"
+  },
+  {
+   "i": 5,
+   "a": 194,
+   "b": 286,
+   "name": "dino"
+  },
+  {
+   "i": 6,
+   "a": 286,
+   "b": 354,
+   "name": "estrada"
+  },
+  {
+   "i": 7,
+   "a": 354,
+   "b": 395,
+   "name": "curva"
+  },
+  {
+   "i": 8,
+   "a": 395,
+   "b": 450,
+   "name": "nilton"
+  },
+  {
+   "i": 9,
+   "a": 450,
+   "b": 516,
+   "name": "vailati"
+  },
+  {
+   "i": 10,
+   "a": 516,
+   "b": 605,
+   "name": "serra"
+  },
+  {
+   "i": 11,
+   "a": 605,
+   "b": 704,
+   "name": "procura"
+  },
+  {
+   "i": 12,
+   "a": 704,
+   "b": 787,
+   "name": "estatua"
+  },
+  {
+   "i": 13,
+   "a": 787,
+   "b": 840,
+   "name": "ideia"
+  },
+  {
+   "i": 14,
+   "a": 840,
+   "b": 894,
+   "name": "praca"
+  },
+  {
+   "i": 15,
+   "a": 894,
+   "b": 942,
+   "name": "album"
+  },
+  {
+   "i": 16,
+   "a": 942,
+   "b": 1042,
+   "name": "ponta"
+  },
+  {
+   "i": 17,
+   "a": 1042,
+   "b": 1087,
+   "name": "cheque"
+  },
+  {
+   "i": 18,
+   "a": 1087,
+   "b": 1161,
+   "name": "ferro"
+  },
+  {
+   "i": 19,
+   "a": 1161,
+   "b": 1212,
+   "name": "martelo"
+  },
+  {
+   "i": 20,
+   "a": 1212,
+   "b": 1260,
+   "name": "palpite"
+  },
+  {
+   "i": 21,
+   "a": 1260,
+   "b": 1328,
+   "name": "pintar"
+  },
+  {
+   "i": 22,
+   "a": 1328,
+   "b": 1405,
+   "name": "critica"
+  },
+  {
+   "i": 23,
+   "a": 1405,
+   "b": 1468,
+   "name": "sozinho"
+  },
+  {
+   "i": 24,
+   "a": 1468,
+   "b": 1558,
+   "name": "enchente"
+  },
+  {
+   "i": 25,
+   "a": 1558,
+   "b": 1618,
+   "name": "firme"
+  },
+  {
+   "i": 26,
+   "a": 1618,
+   "b": 1670,
+   "name": "momo"
+  },
+  {
+   "i": 27,
+   "a": 1670,
+   "b": 1717,
+   "name": "natal"
+  },
+  {
+   "i": 28,
+   "a": 1717,
+   "b": 1775,
+   "name": "mascara"
+  },
+  {
+   "i": 29,
+   "a": 1775,
+   "b": 1824,
+   "name": "ironia"
+  },
+  {
+   "i": 30,
+   "a": 1824,
+   "b": 1974,
+   "name": "lei"
+  },
+  {
+   "i": 31,
+   "a": 1974,
+   "b": 2040,
+   "name": "segredo"
+  },
+  {
+   "i": 32,
+   "a": 2040,
+   "b": 2078,
+   "name": "viagens"
+  },
+  {
+   "i": 33,
+   "a": 2078,
+   "b": 2124,
+   "name": "viajar"
+  },
+  {
+   "i": 34,
+   "a": 2124,
+   "b": 2183,
+   "name": "pes"
+  },
+  {
+   "i": 35,
+   "a": 2183,
+   "b": 2302,
+   "name": "familia"
+  },
+  {
+   "i": 36,
+   "a": 2302,
+   "b": 2370,
+   "name": "janela"
+  },
+  {
+   "i": 37,
+   "a": 2370,
+   "b": 2430,
+   "name": "beirario"
+  },
+  {
+   "i": 38,
+   "a": 2430,
+   "b": 2535,
+   "name": "litoral"
+  },
+  {
+   "i": 39,
+   "a": 2535,
+   "b": 2585,
+   "name": "banco"
+  },
+  {
+   "i": 40,
+   "a": 2585,
+   "b": 2640,
+   "name": "avistar"
+  },
+  {
+   "i": 41,
+   "a": 2640,
+   "b": 2670,
+   "name": "tu"
+  },
+  {
+   "i": 42,
+   "a": 2670,
+   "b": 2730,
+   "name": "lembra"
+  },
+  {
+   "i": 43,
+   "a": 2730,
+   "b": 2794,
+   "name": "vi"
+  },
+  {
+   "i": 44,
+   "a": 2794,
+   "b": 2841,
+   "name": "menina"
+  },
+  {
+   "i": 45,
+   "a": 2841,
+   "b": 2886,
+   "name": "adulta"
+  },
+  {
+   "i": 46,
+   "a": 2886,
+   "b": 2953,
+   "name": "aqui"
+  },
+  {
+   "i": 47,
+   "a": 2953,
+   "b": 3007,
+   "name": "pergunta"
+  },
+  {
+   "i": 48,
+   "a": 3007,
+   "b": 3096,
+   "name": "foto"
+  }
+ ],
+ "cues": [
+  [
+   0,
+   44,
+   "Ô, Tijucas!"
+  ],
+  [
+   44,
+   75,
+   "Tu tem foto"
+  ],
+  [
+   75,
+   124,
+   "no meu rabinho?"
+  ],
+  [
+   124,
+   157,
+   "Minha cara?"
+  ],
+  [
+   157,
+   194,
+   "Cortaram!"
+  ],
+  [
+   194,
+   230,
+   "Eu sou o Dino!"
+  ],
+  [
+   230,
+   286,
+   "E adivinha onde|essa história começou?"
+  ],
+  [
+   286,
+   316,
+   "Na estrada,"
+  ],
+  [
+   316,
+   377,
+   "em 1986."
+  ],
+  [
+   377,
+   417,
+   "O prefeito Nilton,"
+  ],
+  [
+   417,
+   449,
+   "o Gordo,"
+  ],
+  [
+   449,
+   497,
+   "e Luiz Carlos|Vailati"
+  ],
+  [
+   497,
+   538,
+   "iam pra uma reunião"
+  ],
+  [
+   538,
+   606,
+   "em Santo Amaro|da Imperatriz."
+  ],
+  [
+   606,
+   640,
+   "Espia ali,"
+  ],
+  [
+   640,
+   679,
+   "no meio do mato."
+  ],
+  [
+   679,
+   705,
+   "Tá vendo?"
+  ],
+  [
+   705,
+   743,
+   "Um dinossauro!"
+  ],
+  [
+   743,
+   787,
+   "Calma, era|uma estátua."
+  ],
+  [
+   787,
+   836,
+   "Eles foram atrás|do artista."
+  ],
+  [
+   836,
+   894,
+   "Queriam um aqui|na Beira-Rio!"
+  ],
+  [
+   894,
+   936,
+   "Segundo o Nilton,"
+  ],
+  [
+   936,
+   1013,
+   "quem pagou foi|o Murilo Furtado,"
+  ],
+  [
+   1013,
+   1044,
+   "o Ponta."
+  ],
+  [
+   1044,
+   1087,
+   "Com um cheque!"
+  ],
+  [
+   1087,
+   1115,
+   "E quanto tempo"
+  ],
+  [
+   1115,
+   1145,
+   "o escultor Carlos"
+  ],
+  [
+   1145,
+   1212,
+   "levou pra montar|a minha estrutura?"
+  ],
+  [
+   1212,
+   1260,
+   "Um mês?"
+  ],
+  [
+   1260,
+   1328,
+   "Menos de|três dias!"
+  ],
+  [
+   1328,
+   1369,
+   "E ainda teve|gente dizendo"
+  ],
+  [
+   1369,
+   1399,
+   "que um dinossauro"
+  ],
+  [
+   1399,
+   1468,
+   "não tinha nada|a ver com Tijucas."
+  ],
+  [
+   1468,
+   1517,
+   "Em 2008,"
+  ],
+  [
+   1517,
+   1559,
+   "o rio subiu."
+  ],
+  [
+   1559,
+   1619,
+   "Eu fiquei de pé."
+  ],
+  [
+   1619,
+   1670,
+   "Já fui Rei Momo,"
+  ],
+  [
+   1670,
+   1717,
+   "brilhei no Natal"
+  ],
+  [
+   1717,
+   1775,
+   "e até usei máscara!"
+  ],
+  [
+   1775,
+   1823,
+   "Nada a ver, né?"
+  ],
+  [
+   1823,
+   1874,
+   "Em 2022,"
+  ],
+  [
+   1874,
+   1907,
+   "virei patrimônio"
+  ],
+  [
+   1907,
+   1974,
+   "histórico e cultural|de Tijucas."
+  ],
+  [
+   1974,
+   2041,
+   "Mas sabe do que|eu mais gosto?"
+  ],
+  [
+   2041,
+   2077,
+   "Das viagens."
+  ],
+  [
+   2077,
+   2123,
+   "Eu? Viajar?"
+  ],
+  [
+   2123,
+   2183,
+   "Sem tirar|o pé daqui!"
+  ],
+  [
+   2183,
+   2228,
+   "Famílias de|Canelinha,"
+  ],
+  [
+   2228,
+   2267,
+   "São João Batista"
+  ],
+  [
+   2267,
+   2301,
+   "e Nova Trento"
+  ],
+  [
+   2301,
+   2357,
+   "passavam por mim|na Beira-Rio"
+  ],
+  [
+   2357,
+   2430,
+   "pra pegar a BR-101."
+  ],
+  [
+   2430,
+   2484,
+   "Rumo a Florianópolis,"
+  ],
+  [
+   2484,
+   2535,
+   "às praias do litoral..."
+  ],
+  [
+   2535,
+   2585,
+   "Lá no banco de trás,"
+  ],
+  [
+   2585,
+   2639,
+   "quem me via primeiro?"
+  ],
+  [
+   2639,
+   2670,
+   "Tu?"
+  ],
+  [
+   2670,
+   2731,
+   "Pois, dessa vez,"
+  ],
+  [
+   2731,
+   2794,
+   "eu te vi primeiro."
+  ],
+  [
+   2794,
+   2841,
+   "Olha tu aí..."
+  ],
+  [
+   2841,
+   2885,
+   "Tu cresceu."
+  ],
+  [
+   2885,
+   2953,
+   "Eu continuei aqui."
+  ],
+  [
+   2953,
+   3007,
+   "Agora me conta..."
+  ],
+  [
+   3007,
+   3096,
+   "quem bateu|essa foto?"
+  ]
+ ]
+}
