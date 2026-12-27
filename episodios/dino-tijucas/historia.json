@@ -1,0 +1,257 @@
+{
+  "empresa": "O Dino de Tijucas",
+  "estilo": "Animação autoral 3D vertical, textura de concreto pintado verde-jade e ventre marfim, pescoço muito comprido, cabeça estreita, olhos com íris avermelhadas, braços pequenos erguidos, duas pernas e cauda longa no chão. Mesma silhueta. Luz quente da Beira-Rio, balaustrada branca vazada, pinheiro alto. Usar as referências próprias do projeto. Olhar expressivo com humor. Pés plantados. Usar a menina e a adulta como personagens fictícias. As duas fotos de Nilton só entram na montagem como retratos de arquivo. Não incluir caracteres gráficos, texto ou logos no render. A tipografia será aplicada na montagem.",
+  "post": "🦕 Tijucano que é tijucano tem aquela foto no rabinho do Dino… né? 📸\n\nA tua tá onde? 1️⃣ No álbum de casa  2️⃣ No celular  3️⃣ Preciso perguntar pra mãe!\n\nEm 1986, o prefeito Nilton José Fagundes, o Gordo, e Luiz Carlos Vailati viram uma estátua em Santo Amaro da Imperatriz. Dali veio a ideia do nosso Dino. Em 2022, ele virou patrimônio histórico e cultural de Tijucas.\n\nAgora me conta… quem bateu a tua foto? Se lembrar, marca essa pessoa. 💚\n\nCriação do vídeo • Anderson Marques Vieira\nAnimação com IA e cenas reconstituídas. Fontes • relato de Nilton Fagundes, TV Vip e Lei nº 2.913/2022.\n\n#Tijucas #DinoDeTijucas #HistoriasDeTijucas #SantaCatarina",
+  "pendencias": [
+    "Validar as permissões e os créditos das fotos antes da publicação. A conexão do rabinho com a infância é uma memória proposta por quem encomendou o roteiro.",
+    "1986 é o ano da inspiração no roteiro. Evitar data exata de instalação, altura e idade sem prova conclusiva.",
+    "Conferir a pronúncia local de Vailati, Fagundes e Tijucas. Revisar tempos após a locução.",
+    "Os quadros em IA são estudos de direção. Ainda faltam modelo, animação, mixagem, clipes e validação no celular."
+  ],
+  "fatos": [
+    {
+      "id": "nd",
+      "texto": "Uma moradora relata a confusão com um jacaré. A matéria registra críticas, o apelido Tijussauro e março de 1987.",
+      "fonte": "Notícias do Dia • 29 mar. 2011 • https://ndmais.com.br/noticias/escultura-do-dinossauro-completa-24-anos/",
+      "trecho": "Últimos três parágrafos. A reação do Dino é uma piada escrita para o filme.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "relato",
+      "texto": "O ex-prefeito atribui a ideia a ele e Luiz Carlos Vailati em 1986. Menciona Carlos, o cheque de Murilo Furtado e o prazo inferior a três dias.",
+      "fonte": "Nilton Fagundes • Jornal Razão, via Galera Mix • https://galeramix.com.br/materia/a-historia-da-construcao-do-dino-o-mascote-de-tijucas-9115",
+      "trecho": "Relato de 13 jun. 2022, primeiros dois parágrafos do depoimento. Memória pessoal.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "vip",
+      "texto": "A viagem a Santo Amaro da Imperatriz ocorreu em 1986. A reportagem situa a instalação em março de 1987.",
+      "fonte": "VipSocial • 31 mai. 2023 • https://www.vipsocial.com.br/noticia/dino-de-tijucas-curiosa-hist-ria-do-mascote-da-cidade-/40494",
+      "trecho": "Dois primeiros parágrafos. Pode compartilhar fontes com outros veículos.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "camara",
+      "texto": "A justificativa menciona 1986, as críticas e o apelido Praça do Dino. O anexo estima quatro metros e identifica o concreto.",
+      "fonte": "Câmara Municipal • PL 13/2022 • https://sapl.tijucas.sc.leg.br/media/sapl/public/materialegislativa/2022/6909/projeto_completo.pdf",
+      "trecho": "Páginas 4 a 6. Evitar cravar a altura e a data de instalação.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "agua",
+      "texto": "A foto mostra a água em torno dos pés do Dino. O dia 25 nov. 2008 consta como envio original, sem confirmar o dia da captura.",
+      "fonte": "Erico Rechenmacher • Wikimedia Commons • https://commons.wikimedia.org/wiki/File:Dinossaura_na_enchente_em_Tijucas_-_panoramio.jpg",
+      "trecho": "Imagem consultada e metadados. CC BY-SA 3.0. Somente referência de apuração.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "rei",
+      "texto": "A Prefeitura registrou a caracterização do Dino como Rei Momo no Carnaval.",
+      "fonte": "Prefeitura de Tijucas • 10 fev. 2010 • https://www.tijucas.sc.gov.br/noticias/detalhe/Dino-esta-em-clima-de-Carnaval",
+      "trecho": "Dino está em clima de Carnaval, dois primeiros parágrafos.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "luzes",
+      "texto": "A escultura foi envolvida em pequenas lâmpadas para o Natal.",
+      "fonte": "Galera Mix • 22 nov. 2019 • https://galeramix.com.br/materia/cartao-postal-de-tijucas-ganha-decoracao-natalina-5205",
+      "trecho": "Cartão postal de Tijucas ganha decoração natalina, parágrafo final.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "mascara",
+      "texto": "Dino usou máscara em uma campanha local em 2020.",
+      "fonte": "Correio Catarinense • abr. 2020 • https://correiocatarinense.com.br/geral/dino-de-tijucas-se-alia-a-campanha-de-conscientizacao-pelo-uso-de-mascaras/",
+      "trecho": "Matéria com registro da Prefeitura de Tijucas.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "lei",
+      "texto": "A lei de 2 jun. 2022, publicada dia 6, declarou a escultura na Praça Henrique José Ternes patrimônio histórico e cultural do município.",
+      "fonte": "Município de Tijucas • Lei nº 2.913/2022 • https://sapl.tijucas.sc.leg.br/media/sapl/public/documentoacessorio/2022/6620/lei_no_2913_-_dino.pdf",
+      "trecho": "Art. 1º e extrato de publicação. Não deduzir inscrição no Livro do Tombo.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "alesc",
+      "texto": "Nome completo de Nilton José Fagundes e atuação como prefeito de Tijucas.",
+      "fonte": "ALESC • Memória Política • https://memoriapolitica.alesc.sc.gov.br/biografia/739-Nilton_Fagundes",
+      "trecho": "Ficha biográfica e apresentação. As duas fotos usadas na direção foram enviadas pelo solicitante.",
+      "estado": "confirmado"
+    },
+    {
+      "id": "tvvip",
+      "texto": "A descrição menciona o apelido Gordo, a viagem a Santo Amaro e a reação local.",
+      "fonte": "TV Vip • 31 mai. 2023 • https://www.youtube.com/watch?v=_EOmwX_l1-4",
+      "trecho": "Título e descrição pública. Não se atribuem falas nem minutagem ao vídeo. A mesma pauta está no VipSocial.",
+      "estado": "confirmado"
+    }
+  ],
+  "cenas": [
+    {
+      "id": "rabinho",
+      "seg": 4.2,
+      "arte": "grafismo",
+      "titulo": "TU TEM ESSA FOTO?",
+      "fala": "Ô, Tijucas! Tu tem foto no meu rabinho?",
+      "acao": "Olho na lente. Um recuo rente à cauda revela o Dino. Uma menina de amarelo aparece sentada no rabinho dentro de uma foto. O foco trava no rabo. RABINHO acompanha o arco e pousa em duas linhas com a legenda. Preservar o rosto da menina. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "camara"
+      ]
+    },
+    {
+      "id": "cortaram",
+      "seg": 2.2,
+      "arte": "grafismo",
+      "titulo": "CORTARAM!",
+      "fala": "Minha cara? Cortaram!",
+      "acao": "A câmera coral sobe. Sai uma foto bem enquadrada da menina, com a cabeça do Dino fora do quadro. Ele tenta espiar pela borda. Uma linha tracejada corta a palavra ao meio por 3 quadros. Reunir as metades e manter a palavra inteira. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "camara"
+      ]
+    },
+    {
+      "id": "pergunta",
+      "seg": 2.8,
+      "arte": "grafismo",
+      "titulo": "POR QUE AQUI?",
+      "fala": "Sou o Dino! Como vim parar aqui?",
+      "acao": "A cabeça invade o retrato. O reflexo do olho vira a curva do rio e a foto desliza para revelar um mapa. Na margem, identificar o Dino de Tijucas e a Praça Henrique José Ternes. A linha do rio vira estrada. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "lei"
+      ]
+    },
+    {
+      "id": "viagem",
+      "seg": 4.6,
+      "arte": "grafismo",
+      "titulo": "1986 • A IDEIA",
+      "fala": "Em 1986, em Santo Amaro da Imperatriz,",
+      "acao": "Um carro em miniatura percorre um mapa. Um cartão do álbum apresenta o retrato mais jovem de Nilton antes de o carro chegar ao destino. Exibir “1986 • A ideia”. Na foto, “Nilton José Fagundes” e “Prefeito de Tijucas”. Manter o retrato sem fala. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "relato",
+        "vip",
+        "alesc"
+      ]
+    },
+    {
+      "id": "mato",
+      "seg": 5.2,
+      "arte": "grafismo",
+      "titulo": "NO MATO?!",
+      "fala": "o prefeito Nilton, o Gordo, e Luiz Carlos Vailati viram um dinossauro no mato.",
+      "acao": "O retrato recebe a anotação “Gordo”. Outro cartão dá o nome de Luiz Carlos Vailati. Por trás das folhas aparece uma forma comprida. Afastar o retrato antes da silhueta. Deixar o vulto parado por um instante. Manter a indicação de reconstituição. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "relato",
+        "alesc",
+        "tvvip"
+      ]
+    },
+    {
+      "id": "estatua",
+      "seg": 2.6,
+      "arte": "grafismo",
+      "titulo": "ERA UMA ESTÁTUA!",
+      "fala": "Uma estátua! Quiseram uma aqui também!",
+      "acao": "Um toque revela a textura pétrea da pequena figura. O Dino atual espia pela borda e aponta a Beira-Rio. A silhueta da peça menor se alinha com o desenho do Dino de Tijucas. Apresentar a origem como reconstituição. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "relato",
+        "vip"
+      ]
+    },
+    {
+      "id": "cheque",
+      "seg": 5,
+      "arte": "grafismo",
+      "titulo": "UM CHEQUE?!",
+      "fala": "Segundo o Nilton, Murilo Furtado, o Ponta, pagou com um cheque!",
+      "acao": "Em mesa de época, uma caneta rola até uma folha. O cheque de cena flutua e passa rente à lente. Mostrar somente o papel cenográfico, sem banco, assinatura, números ou valor. A dobra vira o perfil da cauda. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "relato"
+      ]
+    },
+    {
+      "id": "obra",
+      "seg": 5.4,
+      "arte": "grafismo",
+      "titulo": "MENOS DE 3 DIAS",
+      "fala": "O escultor Carlos montou minha estrutura em menos de três dias!",
+      "acao": "A câmera sobe com a armação de ferro. O cimento cobre a malha. Um rolo de tinta revela o ventre branco. O olho pisca. Manter “Segundo Nilton” no canto. Indicar ferro e cimento. Destacar MENOS DE antes do 3. O prazo se refere à estrutura. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "relato",
+        "vip"
+      ]
+    },
+    {
+      "id": "criticas",
+      "seg": 4.9,
+      "arte": "grafismo",
+      "titulo": "UM DINO AQUI?",
+      "fala": "Teve quem dissesse que dinossauro não tinha nada a ver com Tijucas.",
+      "acao": "O Dino encolhe os ombros. Dois sinais de dúvida cruzam o fundo. Os olhos acompanham um deles até o reflexo no rio. O ponto da interrogação cai e faz uma onda circular. A onda vira uma gota de chuva. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "nd",
+        "camara"
+      ]
+    },
+    {
+      "id": "cheia",
+      "seg": 4.3,
+      "arte": "grafismo",
+      "titulo": "2008",
+      "fala": "Em 2008, o rio subiu. Eu fiquei de pé.",
+      "acao": "Num ângulo lateral inspirado na foto de referência, água turva cobre o gramado junto aos pés. Uma corrente move folhas. Ele permanece firme. Tom frio, câmera lateral lenta e chuva em profundidade. Identificar como reconstituição. Sem simular água na barriga. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "agua"
+      ]
+    },
+    {
+      "id": "festas",
+      "seg": 4.5,
+      "arte": "grafismo",
+      "titulo": "REI MOMO",
+      "fala": "Já fui Rei Momo, brilhei no Natal e até usei máscara!",
+      "acao": "Mesma pose em três épocas. Coroa e capa pousam no Carnaval, luzes se acendem no Natal e a máscara cobre o focinho na campanha. Três cortes no mesmo enquadramento. Marcar 2010, 2019 e 2020 discretamente no álbum. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "rei",
+        "luzes",
+        "mascara"
+      ]
+    },
+    {
+      "id": "patrimonio",
+      "seg": 6,
+      "arte": "grafismo",
+      "titulo": "PATRIMÔNIO",
+      "fala": "Nada a ver, né? Em 2022, virei patrimônio de Tijucas!",
+      "acao": "O retrato de Nilton ao lado do Dino entra na página oposta. A câmera se afasta e mostra a praça dourada. A sombra desenha uma moldura. Manter a foto em sua época, sem atribuir data. Em outra área, mostrar “Lei 2.913/2022” e “Histórico e cultural”. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "lei",
+        "camara",
+        "alesc"
+      ]
+    },
+    {
+      "id": "cresceu",
+      "seg": 4.3,
+      "arte": "grafismo",
+      "titulo": "TU CRESCEU.",
+      "fala": "Olha tu aí. Tu cresceu. Eu continuei aqui.",
+      "acao": "A menina de amarelo volta ao rabinho. Um clique. Mesma pose, mesma roupa, agora adulta. O Dino continua no mesmo lugar. Travar a câmera, os pés, a árvore e a cauda. Cortar da menina para a adulta no clique. Evitar transformação facial. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "camara"
+      ]
+    },
+    {
+      "id": "memoria",
+      "seg": 3.8,
+      "arte": "grafismo",
+      "titulo": "QUEM BATEU?",
+      "fala": "Agora me conta… quem bateu essa foto?",
+      "acao": "A foto sai pela câmera. A borda branca ganha o crédito. O Dino encontra o olhar de quem assiste. O último clique volta ao primeiro. Na margem, CRIAÇÃO e Anderson Marques Vieira. Assinar da esquerda para a direita. A pergunta permanece na legenda, abaixo da foto. Aplicar todos os dizeres e números exclusivamente em pós-produção.",
+      "fatos": [
+        "camara"
+      ]
+    }
+  ]
+}

@@ -5,6 +5,7 @@
   "description": "Produção local de histórias verticais com agentes",
   "engines": {"node": ">=22"},
   "scripts": {
+    "dino": "node episodios/dino-tijucas/filme3d/retomar.cjs",
     "check": "node reel.js check",
     "demo": "node reel.js preview exemplo",
     "test": "node --test tests/*.test.js",
