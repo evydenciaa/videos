@@ -1,0 +1,20 @@
+# Material privado e arquivos gerados
+/projetos/
+/build/
+/.exemplo-local/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.srt
+*.vtt
+*.webm
+*.log
+__pycache__/
+.venv/
+.DS_Store
