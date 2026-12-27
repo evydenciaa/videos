@@ -1,0 +1,32 @@
+{
+  "nome": "Correio do Vento • demonstração fictícia",
+  "palco": "rua",
+  "fontes": ["Ficção escrita para testar a animação. Não representa uma empresa real."],
+  "personagens": ["Carrinho coral de mala verde, narrador", "Carta com clipe, passageira"],
+  "ganchos": ["Um carro pode ter saudade?", "Quem viaja aqui sem comprar passagem?", "Essa carta me fez dar meia-volta!"],
+  "pendencias": [],
+  "post": "Se esse carrinho entregasse uma carta sua hoje, pra quem seria? História fictícia do Correio do Vento.",
+  "falas": [
+    [0,1.5,"Um carro"],
+    [1.5,3.4,"pode ter|saudade?"],
+    [3.4,4.3,"Eu tenho!"],
+    [4.3,5.4,"Olha quem"],
+    [5.4,6.2,"voltou."],
+    [6.2,7.8,"Uma carta"],
+    [7.8,9.6,"que eu levei"],
+    [9.6,11.8,"há dez dias."],
+    [11.8,13.5,"E agora"],
+    [13.5,14.8,"veio com"],
+    [14.8,16.7,"a resposta!"],
+    [16.7,17.8,"Você ia"],
+    [17.8,19,"escrever|pra quem?"]
+  ],
+  "efeitos": [
+    [0,1.46,"faixa","SAUDADE?"],
+    [1.5,3.3,"pergunta","?"],
+    [3.4,4.3,"explosao","TENHO!"],
+    [9.6,11.8,"contagem","10"],
+    [16.7,19,"faixa","CONTA AÍ!"]
+  ],
+  "sons": []
+}

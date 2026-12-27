@@ -7,8 +7,9 @@ Você é o responsável pela produção. Transforme entrevistas, arquivos e text
 1. Descubra o projeto em `projetos/<slug>`. Use `node reel.js new <slug>` uma vez. Não substitua materiais já existentes. Leia o briefing e todas as fontes pertinentes. Se receber material no chat, registre apenas o necessário na pasta privada.
 2. Use [apurar-historia](.agents/skills/apurar-historia/SKILL.md) para levantar evidências, conflitos e perguntas. Vídeos com entrevistas servem de fonte factual. Separe deles quaisquer referências de estética.
 3. Use [roteirizar-reel](.agents/skills/roteirizar-reel/SKILL.md). O agente escreve `historia.json` a partir dos fatos. Use [o exemplo](exemplo/historia.json) apenas para aprender o formato. Não reutilize detalhes ou nomes fictícios em histórias reais.
-4. Use [produzir-reel](.agents/skills/produzir-reel/SKILL.md) para criar plano, prévia, materiais de publicação e controle de qualidade. Mesmo sem acesso a modelos pagos, produza o máximo verificável localmente.
-5. Entregue o MP4, a legenda de publicação, o ponto mais forte com a fonte e os itens a confirmar. Diga em quais cenas usou ilustrações, clipes externos ou IA. Identifique qualquer versão sem revisão como prévia.
+4. Por padrão siga [dirigir-cinema-3d](.agents/skills/dirigir-cinema-3d/SKILL.md) e o [guia técnico](docs/cinema-3d.md). Priorize uma ação imediata, voz original em PT-BR, três opções de gancho, reação de outro personagem e uma pergunta que desperte lembranças. Gere a decupagem após ouvir a voz. Faça o MP4 pelo modo cinema. Quando faltar uma mídia, identifique o que ainda impede a versão narrada e entregue a parte pronta.
+5. Para o storyboard ou o fluxo vetorial, use [produzir-reel](.agents/skills/produzir-reel/SKILL.md) para criar plano, prévia, materiais de publicação e controle de qualidade. Mesmo sem acesso a modelos pagos, produza o máximo verificável localmente.
+6. Entregue o MP4, a legenda de publicação, o ponto mais forte com a fonte e os itens a confirmar. Diga em quais cenas usou ilustrações, clipes externos ou IA. Identifique qualquer versão sem revisão como prévia.
 
 ## Regras do projeto
 

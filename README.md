@@ -2,7 +2,13 @@
 
 Transforme entrevistas e textos em Reels verticais que contam uma história de cada vez. O agente faz a pesquisa e escreve o roteiro. A ferramenta local organiza a direção, desenha a prévia, encaixa clipes, aplica títulos e legendas, mistura áudio e verifica o MP4.
 
-**Comece pelo [exemplo fictício](exemplo/historia.json).** Uma oficina recebe um pedido de uma avó para consertar um carro parado há 20 anos. A escala do carro muda tudo. O exemplo não contém dados de clientes.
+## Série em 3D com voz
+
+**Comece pelo [guia de cinema 3D](docs/cinema-3d.md)** e pela [pesquisa de ferramentas no GitHub](docs/pesquisa-cinema-3d.md). O padrão editorial é um personagem autoral em ação no primeiro segundo, locução sintética em português, cortes dirigidos pela voz, efeitos sonoros, legendas em movimento e uma pergunta que convide a comentar.
+
+O modo `cinema` aceita três entradas. Monte clipes independentes para cada empresa, finalize um filme 3D pronto ou renderize no próprio computador o exemplo de rua, com carro e carta em 3D. [Veja o exemplo de roteiro narrado](exemplo/cinema.json). A voz é obrigatória nesse modo e deve ser gerada ou fornecida separadamente. Depois de preparar o projeto, use `node reel.js cinema episodio --hd`.
+
+**Para testar a instalação sem modelos ou chaves, use o [storyboard fictício](exemplo/historia.json).** Uma oficina recebe um pedido de uma avó para consertar um carro parado há 20 anos. A escala do carro muda tudo. O exemplo não contém dados de clientes.
 
 [Diretrizes do agente](AGENTS.md) · [Pauta](docs/briefing.md) · [Comparação de ferramentas e fontes](docs/ferramentas.md)
 
@@ -18,15 +24,19 @@ npm run check
 npm run demo
 ```
 
-Abra **build/exemplo/previa.mp4**. A demonstração é local, silenciosa e dispensa chaves. O primeiro `npm install` requer internet. Se o PowerShell bloquear o atalho de npm, use `npm.cmd`.
+Abra **build/exemplo/previa.mp4**. Essa demonstração de storyboard é local, vetorial, silenciosa e dispensa chaves. O primeiro `npm install` requer internet. Se o PowerShell bloquear o atalho de npm, use `npm.cmd`.
 
 ## Pedido para colar no agente
 
-> Leia AGENTS.md. Crie um episódio para a empresa que vou apresentar, em Tijucas/SC. Use os links e textos abaixo como fontes. Encontre um detalhe surpreendente, confira as versões e proponha três aberturas. Escolha uma, escreva uma história original de 20 a 35 segundos e prepare uma prévia vertical com uma pergunta final. Entregue também as fontes com minutos, a direção de cada cena e a legenda do post. Avance sem serviços pagos e sem publicar. Aqui estão os materiais…
+> Leia AGENTS.md. Crie um episódio para a empresa que vou apresentar, em Tijucas/SC. Use os links e textos abaixo como fontes. Encontre um detalhe surpreendente, confira as versões e proponha três aberturas. Escolha a mais forte. Crie uma história original de 18 a 35 segundos no modo cinema. Abra com uma ação 3D surpreendente e dê uma pista da resposta em até quatro segundos. Use um objeto da empresa como personagem, locução sintética PT-BR, reação de um coadjuvante, câmera em movimento, efeitos sonoros e legendas animadas. Feche com uma pergunta de memória local. Entregue também as fontes com minutos, a direção de cada cena e a legenda do post. Avance sem serviços pagos e sem publicar. Aqui estão os materiais…
 
-O Codex e o Antigravity podem ler as mesmas três skills de projeto em [`.agents/skills`](.agents/skills). Se o cliente não as listar, peça que leia os arquivos indicados em `AGENTS.md`. A instalação global de skills de terceiros é opcional.
+O Codex e o Antigravity podem ler as mesmas quatro skills de projeto em [`.agents/skills`](.agents/skills). Se o cliente não as listar, peça que leia os arquivos indicados em `AGENTS.md`. A instalação global de skills de terceiros é opcional.
 
-## Fluxo por empresa
+No Claude Code, há também o atalho de projeto `/reel-3d`. Cada aplicativo pode ter uma configuração própria de descoberta. As instruções podem ser lidas diretamente.
+
+## Apuração e storyboard por empresa
+
+No fluxo 3D, após a etapa 4 siga a [produção narrada](docs/cinema-3d.md). As etapas 5 a 8 abaixo explicam a alternativa de storyboard e montagem vetorial.
 
 1. `node reel.js new oficina` cria `projetos/oficina/`. Escolha um nome em minúsculas sem espaços. Preencha o briefing ou entregue os materiais ao agente.
 2. Coloque textos, SRT, VTT, áudio e vídeo em `fontes/`. Para vídeos públicos, use `fontes/links.txt` com uma URL por linha. Rode `python fontes.py oficina` para arquivos de texto e legendas locais. O índice em `evidencias.json` registra os trechos e avisos. Cada execução substitui o índice, por isso combine as opções ao usar fontes mistas.

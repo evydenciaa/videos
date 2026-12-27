@@ -3,11 +3,13 @@
 const {project, init, read, plan}=require('./lib/story');
 async function main([cmd,slug,...args]) {
   if(cmd==='check') return require('./lib/render').check();
-  if(!cmd || !slug) throw Error('Uso: node reel.js new|plan|preview|final|omni|voz|sync nome-do-projeto');
+  if(!cmd || !slug) throw Error('Uso: node reel.js new|decupar|cinema|plan|preview|final|omni|voz|sync nome-do-projeto');
   const p=project(slug);
   if(cmd==='new'){ init(p); console.log(p.dir); return; }
+  if(cmd==='cinema')return require('./lib/cinema').cinema(p,args.includes('--hd'));
   const data=read(p,cmd==='final');
   switch(cmd) {
+    case 'decupar': require('./lib/cinema/montagem').decupar(p,data); break;
     case 'sync': require('./lib/sync').proposal(p,data); break;
     case 'plan':
       console.log(p.out, data.seconds+' s', plan(p,data)); break;

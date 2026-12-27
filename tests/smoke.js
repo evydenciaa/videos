@@ -30,6 +30,17 @@ async function test(){
     await assert.rejects(render(p,validate({...story,post:'Mudou'}),true),/desatualizada/);
     const master=await render(p,d,true);
     assert.equal(master.largura,1080);assert.equal(master.quadros,180);
+    const {cinema}=require('../lib/cinema');
+    const base=require('../exemplo/cinema.json');
+    const config={...base,palco:'clipes',falas:[[0,1,'Oi?'],[1,3,'Tudo bem?']],
+      efeitos:[[0,1,'local','AQUI']],cortes:[{id:'pedido',de:.1,ate:1.43},{id:'pedido',ate:3}]};
+    fs.writeFileSync(path.join(tmp,'cinema.json'),json(config));
+    fs.unlinkSync(path.join(p.media,'voz.wav'));
+    make('sine=frequency=600:sample_rate=48000:duration=3','voz.mp3');
+    await cinema(p);
+    const qa=JSON.parse(fs.readFileSync(path.join(p.out,'cinema-previa-qa.json')));
+    assert.equal(qa.quadros,90);
+    assert.equal(qa.estado,'prévia');
     console.log('OK — render híbrido, aprovação e decodificação completa.');
   }finally { fs.rmSync(tmp,{recursive:true,force:true}) }
 }

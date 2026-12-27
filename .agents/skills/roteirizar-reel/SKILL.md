@@ -5,7 +5,7 @@ description: Transformar uma apuração ou briefing empresarial em história cur
 
 # Roteirizar um episódio
 
-Ler `apuracao.md`, o briefing e [o modelo](../../../exemplo/historia.json). Criar três aberturas de até dois segundos em `roteiro.md`. Experimentar uma pergunta com objeto, uma surpresa verdadeira e uma escolha difícil. Escolher a mais específica que se entende sem som. Dar a primeira resposta até o segundo plano.
+Ler `apuracao.md`, o briefing e [o modelo](../../../exemplo/historia.json). Criar três aberturas com impacto nos primeiros dois segundos em `roteiro.md`. Experimentar uma pergunta com objeto, uma surpresa verdadeira e uma escolha difícil. Escolher a mais específica que se entende sem som. Dar uma primeira resposta em até quatro segundos.
 
 ## Estrutura sugerida
 
