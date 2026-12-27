@@ -18,3 +18,15 @@ node_modules/
 __pycache__/
 .venv/
 .DS_Store
+
+# Exceções limitadas aos arquivos do episódio público autorizado.
+!/episodios/dino-tijucas/filme3d/Dino_de_Tijucas.srt
+!/episodios/dino-tijucas/filme3d/som/voz.wav
+!/episodios/dino-tijucas/filme3d/som/efeitos.wav
+!/episodios/dino-tijucas/filme3d/som/trilha.wav
+!/episodios/dino-tijucas/filme3d/som/mix.wav
+!/episodios/dino-tijucas/filme3d/planos/r??.mp4
+/episodios/dino-tijucas/filme3d/out/
+/episodios/dino-tijucas/filme3d/som/retrato.rgba
+*.blend1
+*.dat
