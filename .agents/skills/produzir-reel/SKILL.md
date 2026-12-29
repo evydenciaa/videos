@@ -3,6 +3,10 @@ name: produzir-reel
 description: Montar e conferir Reels a partir de historia.json, com prévia local, cenas opcionais de Flow ou Gemini Omni, narração, trilha, legendas, aprovação e exportação MP4.
 ---
 
+# Revisão de filme 3D
+
+Para uma entrega já montada, use a revisão e o mestre da ficha. Rode `node reel.js studio qa <mp4> --completo`, compare as duas pontas e as emendas com o SRT, ouça em mono e veja também sem som. Revise a pergunta inicial e sua resposta, a legibilidade em celular, os créditos, as fontes e as permissões. A entrega leve mantém o mesmo corte. Corrija apenas as camadas afetadas e registre o resultado em privado. O restante deste guia se aplica ao storyboard vetorial.
+
 # Produzir e revisar
 
 1. Rodar `npm run check`, `node reel.js plan <slug>` e `node reel.js preview <slug>`. Corrigir textos longos. Verificar a abertura, as junções e o encerramento. O desenho padrão é uma prévia quando não representa a empresa.

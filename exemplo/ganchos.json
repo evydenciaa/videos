@@ -1,0 +1,32 @@
+[
+  {
+    "fala": "Como um carro cabe na palma da mão?",
+    "imagem": "Roda gira, foco abre e mostra os dedos da avó.",
+    "som": "Motor pequeno e clique de mola",
+    "fonte": "Exemplo fictício a substituir",
+    "resposta": "A oficina restaurou um brinquedo do pai para o neto.",
+    "motivo": "A mudança de escala é legível mesmo sem áudio.",
+    "fidelidade": 2, "surpresa": 2, "sem_som": 2, "movimento": 2, "entrega": 2,
+    "verificado": false
+  },
+  {
+    "fala": "O que ficou parado vinte anos?",
+    "imagem": "A avó abre a caixa e aparece uma roda.",
+    "som": "Dobradiça e papel",
+    "fonte": "Exemplo fictício a substituir",
+    "resposta": "O carrinho guardado pela família.",
+    "motivo": "A pergunta depende da locução para situar a época.",
+    "fidelidade": 2, "surpresa": 1, "sem_som": 1, "movimento": 2, "entrega": 2,
+    "verificado": false
+  },
+  {
+    "fala": "Quem vai dirigir agora?",
+    "imagem": "A mão do pai entrega uma chave de brinquedo.",
+    "som": "Metal tilintando",
+    "fonte": "Exemplo fictício a substituir",
+    "resposta": "O neto ganha o brinquedo do pai.",
+    "motivo": "A troca de geração conduz ao desfecho.",
+    "fidelidade": 2, "surpresa": 1, "sem_som": 2, "movimento": 1, "entrega": 2,
+    "verificado": false
+  }
+]

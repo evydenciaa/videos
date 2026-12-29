@@ -25,7 +25,7 @@ Para os três modos instale Node 22+, dependências npm, FFmpeg e FFprobe. Confi
 
 ## Convenções de montagem
 
-- Os tempos estão em segundos. A última legenda define a duração, de 1 a 120 s, com quantização em 30 fps. O programa verifica a presença de três alternativas, um sinal de impacto no começo e uma pergunta no fim. A qualidade do gancho e a exatidão da fonte exigem revisão editorial.
+- Os tempos estão em segundos. A última legenda define a duração, a partir de 1 s, com quantização em 30 fps. O programa verifica a presença de três alternativas, um sinal de impacto no começo e uma pergunta em algum momento da história. A qualidade do gancho e a exatidão da fonte exigem revisão editorial.
 - `falas` contém listas como `[0, 1.5, "VOCÊ|LEMBRA?", "VOCÊ"]`. A barra vertical quebra a linha. O quarto valor opcional destaca uma linha inteira. O texto deve acompanhar a voz. Revise especialmente os cortes entre sílabas e pausas.
 - `efeitos` recebe listas como `[0, 1.5, "faixa", "SABIA?"]`. Os tipos são `local`, `pergunta`, `explosao`, `faixa` e `contagem`. A contagem mostra dias e espera um número inteiro escrito como string. Use-a só para prazos em dias. Planeje as sobreposições para não ocultar olhos ou legendas.
 - `sons` recebe `[início no WAV, fim no WAV, entrada no filme, ganho linear]`. Por exemplo, `[0.2, 0.7, 1.1, 0.6]` toca meio segundo de efeito a partir de 1,1 s de filme. Deixe `[]` se não houver efeitos.

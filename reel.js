@@ -2,6 +2,17 @@
 'use strict';
 const {project, init, read, plan}=require('./lib/story');
 async function main([cmd,slug,...args]) {
+  if(cmd==='studio'){
+    const {spawnSync}=require('node:child_process');
+    const file=require('node:path').join(__dirname,'lib','estudio.py');
+    const run=exe=>spawnSync(exe,['-X','utf8',file,...(slug?[slug,...args]:['--help'])],
+      {stdio:'inherit',windowsHide:true});
+    let result=run(process.env.EM_PYTHON||'python');
+    if(result.error?.code==='ENOENT'&&!process.env.EM_PYTHON)result=run(process.platform==='win32'?'py':'python3');
+    if(result.error)throw result.error;
+    process.exitCode=result.status??1;
+    return;
+  }
   if(cmd==='check') return require('./lib/render').check();
   if(!cmd || !slug) throw Error('Uso: node reel.js new|decupar|cinema|plan|preview|final|omni|voz|sync nome-do-projeto');
   const p=project(slug);

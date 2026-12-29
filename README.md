@@ -1,6 +1,19 @@
-# Histórias de Tijucas • SC
+# Em Tijucas · estúdio de histórias em 3D
 
-Transforme entrevistas e textos em Reels verticais que contam uma história de cada vez. O agente faz a pesquisa e escreve o roteiro. A ferramenta local organiza a direção, desenha a prévia, encaixa clipes, aplica títulos e legendas, mistura áudio e verifica o MP4.
+Um filme vertical por história, do primeiro indício ao último quadro. O fluxo combina pesquisa local, roteiro, voz em português, animação, montagem incremental e conferência. Codex e Antigravity usam a [mesma entrada](AGENTS.md).
+
+**[Começar um episódio](docs/estudio.md) · [Direção de cinema](docs/cinema-3d.md) · [Instalação](#rodar-no-windows-macos-ou-linux)**
+
+| Tarefa | Na raiz do repositório |
+| --- | --- |
+| Validar o estúdio localmente | `npm run validar` |
+| Diagnosticar o computador | `node reel.js studio diagnostico` |
+| Abrir uma nova história | `node reel.js new minha-historia` |
+| Retomar a produção | `node reel.js studio status minha-historia` |
+| Localizar revisões privadas | `node reel.js studio listar` |
+| Conferir o mestre | `node reel.js studio qa caminho/filme.mp4 --completo` |
+
+O índice público abaixo contém as edições liberadas. Cada produção privada tem ficha própria no acervo do responsável. Um clone funciona com o exemplo fictício mesmo sem o Drive.
 
 ## O Dino de Tijucas • V4
 
@@ -31,16 +44,16 @@ Abra a raiz da pasta no Codex ou Antigravity. Use Node.js 22 ou mais recente e F
 ```powershell
 git clone https://github.com/evydenciaa/videos.git
 cd videos
-npm install
+npm ci
 npm run check
 npm run demo
 ```
 
-Abra **build/exemplo/previa.mp4**. Essa demonstração de storyboard é local, vetorial, silenciosa e dispensa chaves. O primeiro `npm install` requer internet. Se o PowerShell bloquear o atalho de npm, use `npm.cmd`.
+Abra **build/exemplo/previa.mp4**. Essa demonstração de storyboard é local, vetorial, silenciosa e dispensa chaves. O primeiro `npm ci` requer internet. Se o PowerShell bloquear o atalho de npm, use `npm.cmd`.
 
 ## Pedido para colar no agente
 
-> Leia AGENTS.md. Crie um episódio para a empresa que vou apresentar, em Tijucas/SC. Use os links e textos abaixo como fontes. Encontre um detalhe surpreendente, confira as versões e proponha três aberturas. Escolha a mais forte. Crie uma história original de 18 a 35 segundos no modo cinema. Abra com uma ação 3D surpreendente e dê uma pista da resposta em até quatro segundos. Use um objeto da empresa como personagem, locução sintética PT-BR, reação de um coadjuvante, câmera em movimento, efeitos sonoros e legendas animadas. Feche com uma pergunta de memória local. Entregue também as fontes com minutos, a direção de cada cena e a legenda do post. Avance sem serviços pagos e sem publicar. Aqui estão os materiais…
+> Leia AGENTS.md. Crie um filme sobre [tema] no padrão Em Tijucas. Confira os relatos e escolha a melhor das três aberturas. Mostre a primeira pista nos quatro segundos iniciais. Deixe a história determinar a duração. Prepare a revisão privada com as fontes e o que precisa de confirmação. Materiais disponíveis em [local].
 
 O Codex e o Antigravity podem ler as mesmas quatro skills de projeto em [`.agents/skills`](.agents/skills). Se o cliente não as listar, peça que leia os arquivos indicados em `AGENTS.md`. A instalação global de skills de terceiros é opcional.
 

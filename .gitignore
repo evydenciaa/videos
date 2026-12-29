@@ -30,3 +30,7 @@ __pycache__/
 /episodios/dino-tijucas/filme3d/som/retrato.rgba
 *.blend1
 *.dat
+
+# Fichas, restaurações e relatórios privados do estúdio
+/.estudio/
+/.venv-estudio/

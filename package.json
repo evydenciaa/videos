@@ -9,7 +9,8 @@
     "check": "node reel.js check",
     "demo": "node reel.js preview exemplo",
     "test": "node --test tests/*.test.js",
-    "smoke": "node tests/smoke.js"
+    "smoke": "node tests/smoke.js",
+    "validar": "npm run check && npm test && python -m unittest discover -s tests && npm run smoke"
   },
   "dependencies": {"@napi-rs/canvas": "0.1.100"}
 }

@@ -1,0 +1,37 @@
+name: Estúdio Em Tijucas
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Conferir mudanças do último commit
+        run: python lib/publico.py HEAD^
+      - name: Instalar ferramentas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          npm ci
+      - run: npm run check
+      - run: node reel.js studio diagnostico
+      - run: npm test
+      - run: python -m unittest discover -s tests
+      - run: npm run smoke

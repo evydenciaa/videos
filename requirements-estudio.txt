@@ -1,0 +1,7 @@
+# Ambiente opcional para os motores OpenGL legados, CPython 3.13.
+numpy==2.2.6
+scipy==1.16.3
+pillow==11.3.0
+opencv-python==4.12.0.88
+moderngl==5.13.0
+glcontext==3.3.0

@@ -41,6 +41,30 @@ async function test(){
     const qa=JSON.parse(fs.readFileSync(path.join(p.out,'cinema-previa-qa.json')));
     assert.equal(qa.quadros,90);
     assert.equal(qa.estado,'prévia');
+    const current=()=>JSON.parse(fs.readFileSync(path.join(p.out,'cinema-previa-qa.json')));
+    assert.equal(qa.novos,2);
+    await cinema(p);
+    assert.equal(current().novos,0);
+    assert.equal(current().reutilizado,true);
+    config.efeitos[0][3]='ALI';
+    fs.writeFileSync(path.join(tmp,'cinema.json'),json(config));
+    await cinema(p);
+    assert.equal(current().novos,1);
+    assert.notEqual(current().versao,qa.versao);
+    const store=path.join(p.out,'camadas');
+    assert.equal(fs.readdirSync(store).filter(x=>x.endsWith('.m4a')).length,1);
+    // Exercita a entrada de filme único, áudio com efeitos e a junção dos blocos.
+    fs.unlinkSync(path.join(p.media,'voz.mp3'));
+    fs.unlinkSync(path.join(p.media,'trilha.wav'));
+    make('testsrc2=s=180x320:r=30:d=10.5','filme.mp4');
+    make('sine=frequency=500:sample_rate=48000:duration=10.5','voz.wav');
+    make('anullsrc=r=48000:cl=stereo:d=10.5','trilha.wav');
+    make('anoisesrc=color=pink:d=0.4','efeitos.wav');
+    const externo={...config,palco:'externo',sons:[[0,.2,1,.2]],falas:[[0,2,'Viu?'],[9,10.5,'Até logo.']]};
+    fs.writeFileSync(path.join(tmp,'cinema.json'),json(externo));
+    await cinema(p);
+    assert.equal(current().quadros,315);
+    assert.equal(current().novos,2);
     console.log('OK — render híbrido, aprovação e decodificação completa.');
   }finally { fs.rmSync(tmp,{recursive:true,force:true}) }
 }
