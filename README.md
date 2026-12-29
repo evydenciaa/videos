@@ -41,15 +41,22 @@ O modo `cinema` aceita três entradas. Monte clipes independentes para cada empr
 
 Abra a raiz da pasta no Codex ou Antigravity. Use Node.js 22 ou mais recente e FFmpeg com `ffprobe`, `libx264` e AAC no PATH. Para textos e transcrição, use também Python 3.10+ (no Windows pode ser `py`). A aparência tipográfica da demonstração usa Barlow Condensed Bold e DM Sans Bold, com alternativas do sistema. Se instalar fontes, reinicie o processo de renderização.
 
+### Instalação leve recomendada
+
+O clone parcial baixa as ferramentas e deixa as mídias históricas do Dino para quando precisar delas. Testado com o exemplo e o mesmo conjunto de validações do clone completo.
+
 ```powershell
-git clone https://github.com/evydenciaa/videos.git
+git clone --filter=blob:none --sparse --depth=1 https://github.com/evydenciaa/videos.git
 cd videos
+git sparse-checkout set .agents .github .claude docs exemplo lib tests
 npm ci
 npm run check
 npm run demo
 ```
 
 Abra **build/exemplo/previa.mp4**. Essa demonstração de storyboard é local, vetorial, silenciosa e dispensa chaves. O primeiro `npm ci` requer internet. Se o PowerShell bloquear o atalho de npm, use `npm.cmd`.
+
+Para trabalhar também no Dino, use `git sparse-checkout add episodios/dino-tijucas` com internet. Em uma máquina de desenvolvimento que precise do histórico inteiro, use `git clone https://github.com/evydenciaa/videos.git` sem filtros em uma nova pasta. As produções privadas continuam sob demanda em qualquer modo.
 
 ## Pedido para colar no agente
 
